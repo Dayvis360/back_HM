@@ -12,7 +12,7 @@ const supabase = createClient(
   "eyJhbGciOiJIUzI1NiIsInR5cCI6IkpXVCJ9.eyJpc3MiOiJzdXBhYmFzZSIsInJlZiI6ImdtcWVxc3RiZ2lrcHhncGF4bmlmIiwicm9sZSI6InNlcnZpY2Vfcm9sZSIsImlhdCI6MTc0OTY2MDMwNCwiZXhwIjoyMDY1MjM2MzA0fQ.5pH_DQdx_YQMw5LnSRBM4vrHfgoU4tBhS-6eDqM5jcU" // ⚠️ muy importante usar esta!
 );
 
-// ✅ REGISTRO
+//  REGISTRO
 app.post("/register", async (req, res) => {
   const { email, password, nombre } = req.body;
 
@@ -37,7 +37,7 @@ app.post("/register", async (req, res) => {
   res.json({ success: true });
 });
 
-// ✅ TRANSFERENCIA SEGURA
+//  TRANSFERENCIA SEGURA
 app.post("/transfer", async (req, res) => {
   const { fromId, toId, amount } = req.body;
 
@@ -83,4 +83,4 @@ app.post("/transfer", async (req, res) => {
   res.json({ success: true });
 });
 
-app.listen(3000, () => console.log("✅ Backend corriendo en http://localhost:3000"));
+app.listen(3000, () => console.log(" Backend corriendo en http://localhost:3000"));
